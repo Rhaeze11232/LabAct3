@@ -19,3 +19,18 @@ const total = plants.reduce((sum, p) => sum + p.daysSinceWater, 0);
 console.log("Names:", names);
 console.log("Thirsty:", thirsty);
 console.log("Total days:", total);
+
+
+// Sort and find: Plant that needs water the soonest
+
+const sortedPlants = [...plants].sort((a, b) => {
+  const daysA = a.every - a.daysSinceWater;
+  const daysB = b.every - b.daysSinceWater;
+
+  return daysA - daysB;
+});
+
+const soonest = sortedPlants[0];
+
+console.log("\nSorted Plants:", sortedPlants);
+console.log("Plant that needs water the soonest:", soonest.name);
